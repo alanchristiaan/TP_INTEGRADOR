@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="frmPrincipal/Formulario.csproj" Id="b36eda29-50e5-4627-a863-cac2ee242db8" />
+  <Project Path="TpIntegrador/Clases.csproj" />
+</Solution>

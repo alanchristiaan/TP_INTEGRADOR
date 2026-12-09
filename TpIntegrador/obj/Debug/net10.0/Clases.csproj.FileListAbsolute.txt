@@ -1,0 +1,13 @@
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\TpIntegrador\bin\Debug\net10.0\Clases.deps.json
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\TpIntegrador\bin\Debug\net10.0\Clases.dll
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\TpIntegrador\bin\Debug\net10.0\Clases.pdb
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\TpIntegrador\obj\Debug\net10.0\Clases.csproj.AssemblyReference.cache
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\TpIntegrador\obj\Debug\net10.0\Clases.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\TpIntegrador\obj\Debug\net10.0\Clases.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\TpIntegrador\obj\Debug\net10.0\Clases.AssemblyInfo.cs
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\TpIntegrador\obj\Debug\net10.0\Clases.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\TpIntegrador\obj\Debug\net10.0\Clases.dll
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\TpIntegrador\obj\Debug\net10.0\refint\Clases.dll
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\TpIntegrador\obj\Debug\net10.0\Clases.pdb
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\TpIntegrador\obj\Debug\net10.0\ref\Clases.dll
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\TpIntegrador\obj\Debug\net10.0\Clases.csproj.Up2Date
