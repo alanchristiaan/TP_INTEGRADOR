@@ -31,3 +31,4 @@ C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\frmPrin
 C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\frmPrincipal\obj\Debug\net10.0-windows\Formulario.pdb
 C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\frmPrincipal\obj\Debug\net10.0-windows\Formulario.genruntimeconfig.cache
 C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\frmPrincipal\obj\Debug\net10.0-windows\ref\Formulario.dll
+C:\Users\usuario\Desktop\Trayecto Formativo Programacion\C#\TpIntegrador\frmPrincipal\obj\Debug\net10.0-windows\Formulario.frmLista.resources

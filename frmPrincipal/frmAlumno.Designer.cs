@@ -99,6 +99,8 @@
             txtNombre.Name = "txtNombre";
             txtNombre.Size = new Size(215, 23);
             txtNombre.TabIndex = 1;
+            txtNombre.Validating += txtNombre_Validating;
+            txtNombre.Validated += txtNombre_Validated;
             // 
             // txtApellido
             // 
@@ -107,6 +109,8 @@
             txtApellido.Name = "txtApellido";
             txtApellido.Size = new Size(215, 23);
             txtApellido.TabIndex = 2;
+            txtApellido.Validating += txtApellido_Validating;
+            txtApellido.Validated += txtApellido_Validated;
             // 
             // txtNota
             // 
@@ -115,6 +119,8 @@
             txtNota.Name = "txtNota";
             txtNota.Size = new Size(100, 23);
             txtNota.TabIndex = 3;
+            txtNota.Validating += txtNota_Validating;
+            txtNota.Validated += txtNota_Validated;
             // 
             // btnAceptar
             // 
